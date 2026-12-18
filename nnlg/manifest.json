@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "课程顺序播放助手",
+  "version": "1.0.0",
+  "description": "当前视频自然结束后，按目录顺序打开下一节。",
+  "content_scripts": [{
+    "matches": ["https://bwgls.taiskeji.com/user/node*"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }]
+}
